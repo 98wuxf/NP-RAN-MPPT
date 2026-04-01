@@ -12,8 +12,8 @@ import os
 import json
 from datetime import datetime
 
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../../')))
-from src.simul.pv_env import PVBoostEnv
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+from src.env.pv_env import PVBoostEnv
 from src.models.np_ran import NPRANet
 
 # 固定随机种子确保可复现

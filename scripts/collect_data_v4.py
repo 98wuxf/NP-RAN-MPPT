@@ -4,8 +4,8 @@ from tqdm import tqdm
 import sys
 import os
 
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../../')))
-from src.simul.pv_env import PVBoostEnv
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+from src.env.pv_env import PVBoostEnv
 
 def collect_expert_data():
     """高质量专家数据采集 - 分阶段采样 + 稳态驻留 + 数据平衡"""
